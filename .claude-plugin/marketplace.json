@@ -12,7 +12,7 @@
         "repo": "digitalneedstech/income-tax-plugin"
       },
       "description": "India income tax filing plugin for Claude Code",
-      "version": "1.1.2",
+      "version": "1.0.1",
       "author": {
         "name": "Digital needs"
       },

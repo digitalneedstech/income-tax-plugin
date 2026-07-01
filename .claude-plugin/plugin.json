@@ -1,7 +1,7 @@
 {
   "name": "Income-Tax-Plugin",
   "description": "Claude Code plugin for India income tax workflows that routes users through tax-summary preparation and salaried return filing, with support for regime comparison, portal-ready handoff creation, and structured ITR-1 oriented portal guidance.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "Piyush Bhatia"
   }
