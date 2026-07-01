@@ -26,6 +26,7 @@ If portal filing reveals that prepared values or classifications are wrong, the 
 
 - Start workflow skill: `/income-tax-plugin:start-income-tax-workflow`
 - Salaried filing skill: `/income-tax-plugin:income-tax-salaried-filing`
+- Tax liability estimation skill (optional, not a required phase): `/income-tax-plugin:income-tax-liability-estimation`
 - Summary agent: `Income Tax Summary Preparer`
 - Portal agent: `Income Tax Portal Filer`
 

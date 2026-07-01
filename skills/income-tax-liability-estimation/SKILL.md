@@ -1,4 +1,5 @@
 ---
+name: income-tax-liability-estimation
 description: 'Use when the user wants to know the actual tax amount they owe or will be refunded, wants old vs new regime tax computed side by side, or wants a rupee-level tax liability estimate, whether or not a portal-ready summary already exists.'
 argument-hint: 'Provide the assessment year, and either the path to a portal-ready summary file or the gross income, deductions, and tax-already-paid figures directly.'
 user-invocable: true
