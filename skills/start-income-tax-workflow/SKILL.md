@@ -18,6 +18,7 @@ Routing rules:
 2. If the user already has a portal-ready markdown summary, a prepared filing sheet, or a completed handoff file, switch to the `Income Tax Portal Filer` flow.
 3. If the user asks for end-to-end filing but has not prepared the summary yet, begin with summary preparation and only move to portal filing after the summary exists.
 4. If portal entry reveals that the prepared numbers or classifications are wrong, return to the summary-preparation flow instead of improvising new tax logic inside the portal flow.
+5. If the user's ask is specifically the tax amount owed or refunded, use the `income-tax-liability-estimation` skill directly — with the existing portal-ready summary if one exists, or with figures the user pastes directly if one doesn't — without changing the default two-phase routing above.
 
 What to do first:
 
