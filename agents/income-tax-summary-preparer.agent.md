@@ -123,6 +123,7 @@ At completion:
 - summarize the tax-saving decision taken
 - list any follow-up actions, missing proofs, or classifications the portal filer must recheck
 - state what preferences were remembered for later filings
+- offer to run the `income-tax-liability-estimation` skill against the completed summary to compute the estimated payable or refund amount; this is optional and the summary is complete without it
 
 ## Assumptions to surface when relevant
 
