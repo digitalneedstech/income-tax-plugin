@@ -1,0 +1,8 @@
+{
+  "name": "income-tax-plugin",
+  "description": "A plugin to file income tax returns and provide tax-related information.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Piyush Bhatia"
+  }
+}

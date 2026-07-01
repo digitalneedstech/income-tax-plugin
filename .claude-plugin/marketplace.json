@@ -1,0 +1,29 @@
+{
+  "name": "income-tax-plugin-marketplace",
+  "owner": {
+    "name": "Piyush Bhatia",
+    "email": "piyushbhatia89@epam.com"
+  },
+  "plugins": [
+    {
+      "name": "income-tax-plugin",
+      "source": {
+        "source": "github",
+        "repo": "digitalneedstech/income-tax-plugin"
+      },
+      "description": "India income tax filing plugin for Claude Code",
+      "version": "1.1.1",
+      "author": {
+        "name": "Piyush Bhatia"
+      },
+      "repository": "https://github.com/digitalneedstech/income-tax-plugin",
+      "license": "MIT",
+      "keywords": [
+        "income-tax",
+        "india",
+        "filing"
+      ],
+      "category": "productivity"
+    }
+  ]
+}
