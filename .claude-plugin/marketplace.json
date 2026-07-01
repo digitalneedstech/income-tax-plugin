@@ -1,8 +1,8 @@
 {
   "name": "income-tax-plugin-marketplace",
   "owner": {
-    "name": "Piyush Bhatia",
-    "email": "piyushbhatia89@epam.com"
+    "name": "Digital needs",
+    "email": "digitalneeds.tech@epam.com"
   },
   "plugins": [
     {
@@ -14,7 +14,7 @@
       "description": "India income tax filing plugin for Claude Code",
       "version": "1.1.1",
       "author": {
-        "name": "Piyush Bhatia"
+        "name": "Digital needs"
       },
       "repository": "https://github.com/digitalneedstech/income-tax-plugin",
       "license": "MIT",
